@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. Sumber Arto Tiangkatah - Industri Nasional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <div class="p-2 bg-yellow-500 rounded-lg mr-3">
+                        <i class="fas fa-gem text-white text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-extrabold text-gray-900 block leading-none uppercase tracking-tight">PT. SUMBER ARTO TIANGKATAH</span>
+                        <span class="text-xs text-gray-500 font-medium tracking-widest uppercase">Industri Mineral, Gas, & Tambang Nasional</span>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <button onclick="goToSlide(1)" class="nav-link">Profil</button>
+                    <button onclick="goToSlide(2)" class="nav-link">Sektor</button>
+                    <button onclick="goToSlide(3)" class="nav-link">Aset</button>
+                    <button onclick="goToSlide(4)" class="nav-link">Peta Kawasan</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="min-h-screen">
+        <section id="slide-1" class="slide-active">
+            <div class="hero-pattern py-20 text-white min-h-[80vh] flex items-center">
+                <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <span class="badge">PROFIL KORPORASI</span>
+                        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Membangun Negeri Melalui Kekayaan Alam</h1>
+                        <p class="text-lg text-gray-300">PT. Sumber Arto Tiangkatah adalah pilar utama dalam pengelolaan sumber daya mineral, gas, batu bara, dan emas di Indonesia. Kami mengedepankan efisiensi tinggi dan teknologi mutakhir untuk keberlanjutan energi nasional.</p>
+                        <div class="grid grid-cols-2 gap-6 pt-4">
+                            <div class="stat-card">
+                                <p class="text-yellow-400 font-bold text-4xl mb-1">45,000+</p>
+                                <p class="stat-label">Tenaga Kerja Aktif</p>
+                            </div>
+                            <div class="stat-card">
+                                <p class="text-green-400 font-bold text-4xl mb-1">+24%</p>
+                                <p class="stat-label">Kenaikan Kinerja (YoY)</p>
+                            </div>
+                        </div>
+                        <button onclick="goToSlide(2)" class="btn-primary">
+                            Eksplorasi Sektor Operasional <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                    <div class="relative">
+                        <div class="img-container">
+                            <img src="c1.jpeg" alt="Industri" class="w-full h-[550px] object-cover">
+                        </div>
+                        <div class="visi-box">
+                            <p class="font-black text-xl tracking-tight uppercase">Visi Perusahaan:</p>
+                            <p class="text-sm font-medium">"Berinovasi Tanpa Henti, Untuk Kemajuan Negeri"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="slide-2" class="hidden py-20 px-4 bg-gray-50">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="section-title">Sektor Operasional Utama</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Pengelolaan sumber daya alam terintegrasi dalam empat pilar strategis untuk menjamin kedaulatan sumber daya nasional.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="sector-card">
+                        <div class="img-zoom"><img src="w6.jpeg" alt="Mineral"><div class="label bg-blue-600">Mineral</div></div>
+                        <div class="p-6"><h3 class="font-bold">Eksplorasi Mineral Strategis</h3><p>Perusahaan ini menaruh fokus utama pada kegiatan pengolahan sumber daya mineral, khususnya nikel dan tembaga, dengan mengedepankan proses yang terintegrasi, efisien, serta berorientasi pada peningkatan nilai tambah dan keberlanjutan industri.</p></div>
+                    </div>
+                    <div class="sector-card">
+                        <div class="img-zoom"><img src="https://images.unsplash.com/photo-1535732759880-bbd5c7265e3f?w=600" alt="Gas"><div class="label bg-cyan-500">Gas Alam</div></div>
+                        <div class="p-6"><h3 class="font-bold">Gas Alam Cair (LNG)</h3><p>Kegiatan distribusi gas alam bersih diarahkan untuk memenuhi kebutuhan pasar ekspor dengan menjunjung standar kualitas internasional, keandalan pasokan, serta prinsip efisiensi dan keberlanjutan energi.</p></div>
+                    </div>
+                    <div class="sector-card">
+                        <div class="img-zoom"><img src="b2.jpeg" alt="Batu Bara"><div class="label bg-slate-800">Batu Bara</div></div>
+                        <div class="p-6"><h3 class="font-bold">Energi Listrik Nasional</h3><p>Aktivitas penambangan batu bara dilaksanakan secara berkelanjutan melalui penerapan praktik pertambangan yang bertanggung jawab, dengan memperhatikan aspek keselamatan kerja, perlindungan lingkungan, dan keseimbangan sosial.</p></div>
+                    </div>
+                    <div class="sector-card">
+                        <div class="img-zoom"><img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?w=600" alt="Emas"><div class="label bg-yellow-600">Emas</div></div>
+                        <div class="p-6"><h3 class="font-bold">Produksi Logam Mulia</h3><p>Proses pemurnian emas dilakukan hingga mencapai tingkat kemurnian 99,99 persen dengan dukungan teknologi modern dan pengendalian mutu yang ketat untuk memenuhi standar industri dan pasar global.</p></div>
+                    </div>
+                </div>
+                <div class="mt-12 text-center">
+                    <button onclick="goToSlide(3)" class="btn-dark">Lihat Valuasi Aset <i class="fas fa-chevron-right ml-2"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="slide-3" class="hidden py-20 bg-slate-900 text-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-16 gap-8">
+                    <div>
+                        <h2 class="text-4xl font-black mb-4">Kapitalisasi Aset Korporasi</h2>
+                        <p class="text-gray-400">Total aset operasional mencapai <strong class="text-white">Rp 842 Triliun. Optimalisasi dan pengelolaan aset korporasi dilakukan melalui strategi kapitalisasi yang terencana guna meningkatkan nilai ekonomi, memperkuat struktur keuangan, serta mendukung pertumbuhan usaha yang berkelanjutan.</strong>.</p>
+                    </div>
+                    <div class="bg-yellow-500 text-slate-900 p-8 rounded-2xl shadow-2xl text-center min-w-[300px]">
+                        <p class="text-xs font-bold uppercase mb-1 opacity-70">Estimasi Valuasi Pasar</p>
+                        <p class="text-5xl font-black">$58.2 Billion</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                    <div class="aset-item"><img src="h1.jpg" alt="Kilang"><h4>Kilang Pemurnian SAT-01</h4><p>Kapasitas olah 10 ton per bulan.</p></div>
+                    <div class="aset-item"><img src="t1.jpeg" alt="Alat Berat"><h4>Armada Alat Berat Otonom</h4><p>1,200 unit Excavator berbasis teknologi otonom.</p></div>
+                    <div class="aset-item"><img src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?w=600" alt="Pembangkit"><h4>PLTU Mulut Tambang</h4><p>Pembangkit 2x600MW untuk fasilitas produksi.</p></div>
+                </div>
+                <div class="mt-20 text-center">
+                    <button onclick="goToSlide(4)" class="btn-primary">Lihat Peta Kawasan <i class="fas fa-map-marked-alt ml-2"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="slide-4" class="hidden py-20 bg-gray-50">
+            <div class="max-w-5xl mx-auto px-4">
+                <div class="text-center mb-8">
+                    <h2 class="section-title">Masterplan Kawasan Industri</h2>
+                    <p class="text-gray-600">Visualisasi tata letak operasional terintegrasi PT. Sumber Arto Tiangkatah</p>
+                </div>
+                <div class="bg-white p-6 rounded-3xl shadow-2xl border border-gray-200">
+                    <div class="map-grid">
+                        <div class="map-zone bg-green-100 border-green-300 text-green-700">Zona Hijau</div>
+                        <div class="map-zone bg-slate-200 border-slate-400 text-slate-700 col-span-2">Area Pertambangan</div>
+                        <div class="map-zone bg-blue-100 border-blue-300 text-blue-700 row-span-2">Pelabuhan</div>
+                        <div class="map-zone bg-yellow-100 border-yellow-300 text-yellow-700">Pusat Operasional</div>
+                        <div class="map-zone bg-red-100 border-red-300 text-red-700 col-span-2">Kompleks Kilang</div>
+                        <div class="map-zone bg-slate-100 border-slate-300 text-slate-700 col-span-3">Workshop & Energi</div>
+                    </div>
+                </div>
+                <div class="mt-12 text-center">
+                    <button onclick="goToSlide(1)" class="text-blue-600 font-bold hover:underline">Kembali ke Profil</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12 text-center border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-xl font-bold uppercase mb-4">PT. Sumber Arto Tiangkatah</p>
+            <div class="flex justify-center space-x-6 mb-8 text-gray-400">
+                <a href="https://www.instagram.com/nf.dziaulhaq/" class="hover:text-yellow-500"><i class="fab fa-instagram text-2xl"></i></a>
+                <a href="mailto:nawwafdziaulhaq@gmail.com" class="hover:text-yellow-500"><i class="fas fa-envelope text-2xl"></i></a>
+                <a href="https://wa.me/6285749455338" class="hover:text-green-500"><i class="fab fa-whatsapp text-2xl"></i></a>
+            </div>
+            <p class="text-gray-600 text-[10px] tracking-widest uppercase">&copy; 2026 PT. Sumber Arto Tiangkatah. Seluruh Hak Cipta Dilindungi. Nawwafdziaulhaq</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
